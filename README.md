@@ -2,7 +2,7 @@
 <p align="center"><b>4th-year BS Information Technology student</b> at Pampanga State University – Candaba Campus<br>Arayat, Pampanga, Philippines · Looking for an <b>OJT placement</b></p>
 
 <p align="center">
-  <a href="https://mikey171717.github.io/mikecraft/"><b>⛏️ Visit my portfolio: MIKECRAFT</b></a> ·
+  <a href="https://mikey171717.github.io/portfolio/"><b>⛏️ Visit my portfolio: MIKECRAFT</b></a> ·
   <a href="mailto:mikejohnmigore0@gmail.com">✉️ mikejohnmigore0@gmail.com</a>
 </p>
 
